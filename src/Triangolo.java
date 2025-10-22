@@ -1,10 +1,10 @@
 public class Triangolo extends Forma{
-    public Triangolo(double base, double altezza){
-        super(base, altezza);
+    public Triangolo(double base, double altezza, tipoForma tipo){
+        super(base, altezza, tipo);
     }
 
     @Override
     public void calcolaArea() {
-        System.out.println("L'area del triangolo è: " + getBase()*getAltezza()/2);
+        System.out.println("L'area del " + getTipo() + " è: " + getBase()*getAltezza()/2);
     }
 }

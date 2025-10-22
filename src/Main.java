@@ -3,14 +3,11 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        //double base = inputLato(scanner, "Inserisci la lunghezza della base: ");
-        //double altezza = inputLato(scanner,"Inserisci il valore dell'altezza: ");
 
-
-        Rettangolo rettangolo = new Rettangolo(inputLato(scanner,"Inserisci il valore della base: "), inputLato(scanner,"Inserisci il valore dell'altezza: "));
+        Rettangolo rettangolo = new Rettangolo(inputLato(scanner,"Inserisci il valore della base: "), inputLato(scanner,"Inserisci il valore dell'altezza: "), tipoForma.Rettangolo);
         rettangolo.calcolaArea();
 
-        Triangolo triangolo = new Triangolo(inputLato(scanner,"Inerisci il valore della base: "),inputLato(scanner,"Inserisci il valore dell'altezza: "));
+        Triangolo triangolo = new Triangolo(inputLato(scanner,"Inerisci il valore della base: "),inputLato(scanner,"Inserisci il valore dell'altezza: "), tipoForma.Triangolo);
         triangolo.calcolaArea();
 
     }
